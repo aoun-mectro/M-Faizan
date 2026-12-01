@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Faizan Abbas · Mechatronics &amp; Moodkey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e8eef1;--ink:#14232b;--muted:#4b5f69;--line:#b9c8cf;--accent:#00796b;--card:#f6f9fa;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10222a;--ink:#e6f0f3;--muted:#9bb2bc;--line:#2c4551;--accent:#4fd1c0;--card:#17303a;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:48rem;margin:0 auto;padding:4rem 1.25rem 3rem}
+h1{font:800 clamp(2.4rem,9vw,4.4rem)/1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.03em;margin:0 0 .85rem}
+h2{font:600 1.45rem/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 .75rem}
+h3{font:600 1.05rem/1.3 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 .25rem}
+.lead{font-size:1.2rem;color:var(--muted);max-width:36rem;margin:0}
+p{margin:0 0 1rem;max-width:40rem}
+section{margin-top:3.25rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.face-wrap{margin-top:2.25rem;display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center}
+.oled{width:min(100%,20rem);aspect-ratio:2/1;background:#05090b;border:6px solid #2a3a42;border-radius:12px;display:block}
+.oled .px{stroke:#bff3ff;fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.oled .spin{transform-box:fill-box;transform-origin:center;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.face-side{flex:1;min-width:14rem}
+button.press{font:500 1rem "IBM Plex Sans",sans-serif;background:var(--accent);color:#fff;border:0;border-radius:6px;padding:.7rem 1.4rem;cursor:pointer;touch-action:manipulation;user-select:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.press{color:#06201c}}
+button.press:active{transform:translateY(1px)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.state{margin:.75rem 0 0;color:var(--muted);font-size:.95rem;min-height:1.6em}
+.hint{margin:.25rem 0 0;color:var(--muted);font-size:.9rem}
+ol.stages{list-style:none;padding:0;margin:1.25rem 0 0;display:grid;gap:.75rem}
+ol.stages li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem}
+ol.stages p{margin:0;color:var(--muted);font-size:.98rem}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0 0}
+.facts li{border:1px solid var(--line);background:var(--card);border-radius:4px;padding:.25rem .7rem;font-size:.95rem}
+.links{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.links span{display:inline-block;min-width:5.5rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){.oled .spin{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Muhammad Faizan Abbas</h1>
+  <p class="lead">Mechatronics Engineering student at Air University Islamabad, building a small robot with a big personality.</p>
+
+  <section>
+    <h2>About me</h2>
+    <p>I'm in my first semester of Mechatronics Engineering at Air University Islamabad. I'm learning how electronics, mechanics and code work together, and I like to learn by building something real.</p>
+    <p>My main project right now is Moodkey, an interactive robot keychain built on the ESP32.</p>
+    <ul class="facts"><li>Mechatronics</li><li>ESP32</li><li>C++</li><li>Electronics</li><li>Open-source hardware</li></ul>
+  </section>
+
+  <section>
+    <h2>Moodkey</h2>
+    <p>A pocket-sized keychain with a small OLED face that reacts when a child plays with it. It is a toy and a learning tool in one. Because it is open source, a child, parent or teacher can open it up, read the code and change the faces. I'm building it with my group, Aoun Muhammad and Zirwa Khalid, for our ICT theme project.</p>
+    <ol class="stages">
+      <li><h3>Stage 1: Button (in progress)</h3><p>ESP32 DevKit V1, a 0.96" OLED and one button. The faces run on a state machine: bored, happy, dizzy and angry.</p></li>
+      <li><h3>Stage 2: Motion (planned)</h3><p>A gyroscope replaces the button. Shaking makes it dizzy and tilting makes it sleepy.</p></li>
+      <li><h3>Stage 3: Sound (planned)</h3><p>A speaker and microSD card play songs, with faces that match the music.</p></li>
+    </ol>
+    <p style="margin-top:1.25rem">The plan is to publish the schematics, board layout, enclosure files and firmware under open licences, with no camera, microphone or accounts in the device.</p>
+  </section>
+
+  <section>
+    <h2>Find me</h2>
+    <ul class="links">
+      <li><span>Email</span><a href="mailto:m.faizan.mectro@gmail.com">m.faizan.mectro@gmail.com</a></li>
+      <li><span>GitHub</span><a href="https://github.com/mfaizan-ict-practice" target="_blank" rel="noopener">github.com/mfaizan-ict-practice</a></li>
+      <li><span>YouTube</span><a href="https://www.youtube.com/@mechaverse-lab" target="_blank" rel="noopener">@mechaverse-lab</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/muhammad-faizan-abbas-a1b14643b" target="_blank" rel="noopener">Muhammad Faizan Abbas</a></li>
+    </ul>
+  </section>
+
+  <footer>© Muhammad Faizan Abbas</footer>
+</main>
+</body>
+</html>
